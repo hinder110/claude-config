@@ -15,9 +15,7 @@ npm install -g @anthropic-ai/claude-code
 # 3. 运行同步脚本
 bash setup.sh
 
-# 4. 编辑 API key
-vim ~/.claude/settings.json
-# 把 YOUR_API_KEY_HERE 替换为你的 DeepSeek API key
+# 4. 用 ccswitch 配置 API key（设置里不包含 key）
 
 # 5. 安装插件（在 Claude Code 中依次运行）
 claude
@@ -32,9 +30,9 @@ claude
 | 文件 | 说明 |
 |---|---|
 | `CLAUDE.md` | 全局指令（CodeGraph 优先、Git 工作流） |
-| `settings.json` | 主配置模板（DeepSeek 后端、权限预设） |
-| `settings.local.json` | 本地权限配置 |
+| `settings.json` | 主配置（DeepSeek 后端、权限预设，不含 key） |
 | `known_marketplaces.json` | 插件市场地址 |
+| `installed_plugins.json` | 已安装插件清单 |
 | `skills/` | 自定义 Skills（frontend-design, hexo-publish, karpathy-guidelines） |
 | `setup.sh` | 一键同步脚本 |
 
@@ -48,7 +46,6 @@ cd ~/git_code/claude-config
 # 同步最新配置
 cp ~/.claude/CLAUDE.md CLAUDE.md
 cp ~/.claude/settings.json settings.json
-# 记得把 API key 改回 YOUR_API_KEY_HERE
 
 # 提交推送
 git add -A && git commit -m "更新配置" && git push
