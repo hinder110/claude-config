@@ -1,0 +1,26 @@
+{
+  "claude-plugins-official": {
+    "source": {
+      "source": "github",
+      "repo": "anthropics/claude-plugins-official"
+    }
+  },
+  "karpathy-skills": {
+    "source": {
+      "source": "github",
+      "repo": "swarmclawai/andrej-karpathy-skills"
+    }
+  },
+  "caveman": {
+    "source": {
+      "source": "github",
+      "repo": "JuliusBrussee/caveman"
+    }
+  },
+  "cc-plugins": {
+    "source": {
+      "source": "github",
+      "repo": "kossakovsky/cc-plugins"
+    }
+  }
+}

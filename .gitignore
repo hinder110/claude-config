@@ -1,0 +1,6 @@
+# 不要提交包含真实 API key 的文件
+settings.json.local
+
+# 备份文件
+*.bak
+backups/
